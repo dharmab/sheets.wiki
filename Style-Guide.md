@@ -55,7 +55,6 @@ Package names should begin with `com.dharmab` and should be in lowercase. (`com.
 Member variables are not treated differently from normal variables for purposes of naming. Use your editor’s syntax highlighting to make them stand out. Only use the `this` keyword  where it is explicitly required. In all other instances, refer to member variables directly.
 
 ````Java
-// DO NOT DO THIS
 public Class MyClass {
     private int foo;
     
