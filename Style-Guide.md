@@ -8,7 +8,7 @@ Source code should be treated as an [AST](https://en.wikipedia.org/wiki/Abstract
 
 Use 4 spaces for indentation.
 
-> While tab indentation would be a better fit for the AST-based philosophy, they have problems outside of the editor. The cool thing about using tabs for indentation is that the user can set the tabs to a custom width, so no matter if they prefer 2, 3, 4, 6 or 8 spaces of indentation they can view the code however they like. However, most editors and code viewers default to displaying tabs as 8 characters wide (which makes reading heavily indented Java problematic) and the Tab key is reserved in a web browser, making it harder to write code snippets. An ideal solution would be an AST-based editor that could, for example, display two spaces when you insert an indent but write 4 spaces to the source code file. Alas, no such editor currently exists.
+> While tab indentation would be a better fit for the AST-based philosophy, they have problems outside of the editor. The cool thing about using tabs for indentation is that the user can set the tabs to a custom width, so no matter if they prefer 2, 3, 4, 6 or 8 spaces of indentation they can view the code however they like. However, most editors and code viewers default to displaying tabs as 8 characters wide which makes reading heavily indented Java code problematic. Also, the tab key is reserved in a web browser making it harder to write code snippets in an issue tracker, blog post, reddit comment, browser-based IDE, etc. An ideal solution would be an AST-based editor that could, for example, display two spaces when you insert an indent but write 4 spaces to the source code file. Alas, no such editor currently exists.
 
 There should never be no more than one consecutive blank line.
 
