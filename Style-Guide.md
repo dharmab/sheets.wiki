@@ -1,16 +1,18 @@
 # Philosophy
 
-Source code should be treated as an [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree), not an array of characters. A [sufficiently advanced IDE](https://www.jetbrains.com/idea/) should handle most of the work or organizing and searching your code.
+Source code should be treated as an [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree), not an array of characters. A [sufficiently advanced IDE](https://www.jetbrains.com/idea/) should handle most of the work or organizing and searching your code. Style rules should make it as easy as possible for a computer to read code and reformat it to fit the user's preference.
 
 # Rules
 
 ## Whitespace
 
-4 spaces should always be used for indentation. Do not use tabs.
+Use 4 spaces for indentation.
+
+> While tab indentation would be a better fit for the AST-based philosophy, they have problems outside of the editor. The cool thing about using tabs for indentation is that the user can set the tabs to a custom width, so no matter if they prefer 2, 3, 4, 6 or 8 spaces of indentation they can view the code however they like. However, most editors and code viewers default to displaying tabs as 8 characters wide (which makes reading heavily indented Java problematic) and the Tab key is reserved in a web browser, making it harder to write code snippets. An ideal solution would be an AST-based editor that could, for example, display two spaces when you insert an indent but write 4 spaces to the source code file. Alas, no such editor currently exists.
 
 There should never be no more than one consecutive blank line.
 
-There should be a space between a controler structure keyword and any following opening parentheses.
+There should be a space between a control structure keyword and any following opening parentheses.
 
 ````Java
 // DO NOT DO THIS
@@ -76,6 +78,7 @@ Always use braces for if-statements, even if the body is a single line.
 if (condition) then
     doStuff();
 };
+
 // DO THIS
 if (condition) then {
     doStuff();
@@ -101,6 +104,20 @@ public Class MyClass {
     };
 
     // Setters and Getters
+    public
+    [. . .]
+}
+
+// DO THIS
+public Class MyClass {
+    private int foo;
+    private String bar;
+    private long baz;
+    
+    public MyClass() {
+    
+    };
+
     [. . .]
 }
 ````
@@ -180,3 +197,6 @@ request.fire(new Receiver<Void> {
 ````
 
 This makes it easier for readers to follow the program flow. Remember that a decent IDE will collapse the anonymous class into lambda syntax, so don't worry too much about how complex it looks when expanded.
+
+# Footnotes
+
