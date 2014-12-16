@@ -102,7 +102,9 @@ public Class MyClass {
     };
 
     // Setters and Getters
-    public
+    public void setFoo(int foo) {
+        this.foo = foo;
+    }
     [. . .]
 }
 
@@ -116,6 +118,9 @@ public Class MyClass {
     
     };
 
+    public void setFoo(int foo) {
+        this.foo = foo;
+    }
     [. . .]
 }
 ```
