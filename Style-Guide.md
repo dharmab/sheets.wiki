@@ -77,12 +77,12 @@ Always use braces for if-statements, even if the body is a single line.
 // DO NOT DO THIS
 if (condition) then
     doStuff();
-};
+}
 
 // DO THIS
 if (condition) then {
     doStuff();
-};
+}
 ```
 ## Comments
 
@@ -99,7 +99,7 @@ public Class MyClass {
     // Constructor
     public MyClass() {
     
-    };
+    }
 
     // Setters and Getters
     public void setFoo(int foo) {
@@ -116,7 +116,7 @@ public Class MyClass {
     
     public MyClass() {
     
-    };
+    }
 
     public void setFoo(int foo) {
         this.foo = foo;
@@ -144,7 +144,7 @@ public Class MyClass {
     public MyClass(int foo) {
         // okay to use this.foo here because of overlapping names
         this.foo = foo;
-    };
+    }
 
     public int getFoo() {
         // do not use this.foo where it is no required
@@ -188,7 +188,7 @@ Receiver<Void> receiver = new Receiver<> {
     public void onSuccess(Void response) {
         doStuff();
     }
-};
+}
 request.fire(receiver);
 
 // PREFER THIS
@@ -197,7 +197,7 @@ request.fire(new Receiver<Void> {
     public void onSuccess(Void response) {
         doStuff();
     }
-};
+}
 ````
 
 This makes it easier for readers to follow the program flow. Remember that a decent IDE will collapse the anonymous class into lambda syntax, so don't worry too much about how complex it looks when expanded.
