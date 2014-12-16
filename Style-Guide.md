@@ -187,7 +187,6 @@ Receiver<Void> receiver = new Receiver<> {
 request.fire(receiver);
 
 // PREFER THIS
-
 request.fire(new Receiver<Void> {
     @Override
     public void onSuccess(Void response) {
@@ -197,6 +196,3 @@ request.fire(new Receiver<Void> {
 ````
 
 This makes it easier for readers to follow the program flow. Remember that a decent IDE will collapse the anonymous class into lambda syntax, so don't worry too much about how complex it looks when expanded.
-
-# Footnotes
-
