@@ -42,7 +42,7 @@ while (conditon) {
 }
 ````
 
-Do not pull wrap the content of parentheses with spaces.
+Do not wrap the content of parentheses with spaces.
 
 ````Java
 // DO NOT DO THIS
@@ -59,7 +59,7 @@ if (conditon) then {
 ## Braces
 Do not place opening braces on a new line.
 
-````Java
+```Java
 // DO NOT DO THIS
 public void myMethod
 {
@@ -70,10 +70,10 @@ public void myMethod
 public void myMethod {
     // do stuff
 }
-````
+```
 
 Always use braces for if-statements, even if the body is a single line.
-````Java
+```Java
 // DO NOT DO THIS
 if (condition) then
     doStuff();
@@ -83,14 +83,12 @@ if (condition) then
 if (condition) then {
     doStuff();
 };
-````
+```
 ## Comments
 
 Do not use comments to separate class fields, constructors, methods, etc.
 
-Javadoc comments should precede annotations. Annotations have alter the semantics of a class or method and should be considered part of the class or method content.
-
-````Java
+```Java
 // DO NOT DO THIS
 public Class MyClass {
     // fields
@@ -120,7 +118,9 @@ public Class MyClass {
 
     [. . .]
 }
-````
+```
+
+Javadoc comments should precede annotations. Annotations have alter the semantics of a class or method and should be considered part of the class or method content.
 
 ## Naming
 
