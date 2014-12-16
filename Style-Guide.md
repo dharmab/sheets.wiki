@@ -85,6 +85,8 @@ if (condition) then {
 
 Do not use comments to separate class fields, constructors, methods, etc.
 
+Javadoc comments should precede annotations. Annotations have alter the semantics of a class or method and should be considered part of the class or method content.
+
 ````Java
 // DO NOT DO THIS
 public Class MyClass {
@@ -133,15 +135,19 @@ Acronyms should be treated as a word for purposes of capitalization.
 
 ```Java
 // DO NOT DO THIS
-private Object HTTPRequest;
-private Object studentGPA;
+Decimal studentGPA;
+HTTPRequest newHTTPRequest;
 
 // DO THIS
-private Object httpRequest;
-private Object studentGpa;
+HttpRequest newHttpRequest;
+Decimal studentGpa;
 ````
 
-Unfortunately this is not consistent across libraries (or even within the Java standard library), but at least our own code can be consistent :confused: 
+Unfortunately this is not consistent across libraries (or even within the Java standard library :confused:), but at least our own code can be consistent.
+
+## Annotations
+
+Always use the `@Override` annotation wherever it is legal. This enable compile-time checks that can catch errors when using an override.
 
 # Guidelines
 
