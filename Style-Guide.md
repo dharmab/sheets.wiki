@@ -77,7 +77,7 @@ Always use braces for if-statements, even if the body is a single line.
 // DO NOT DO THIS
 if (condition) then
     doStuff();
-}
+
 
 // DO THIS
 if (condition) then {
@@ -147,7 +147,7 @@ public Class MyClass {
     }
 
     public int getFoo() {
-        // do not use this.foo where it is no required
+        // do not use this.foo where it is not required
         return foo;
     }
 }
