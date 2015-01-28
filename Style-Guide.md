@@ -201,3 +201,24 @@ request.fire(new Receiver<Void> {
 ````
 
 This makes it easier for readers to follow the program flow. Remember that a decent IDE will collapse the anonymous class into lambda syntax, so don't worry too much about how complex it looks when expanded.
+
+## Increment operator
+
+When given a choice between the pre-increment/pre-decrement and post-increment/post-decrement operators, prefer the preincrement operator. If both will work in a situation, the pre- operator is usually the more semantically accurate of the two.
+
+```Java
+int x = 0;
+
+// Equivalent to ++x;
+int preincrement() {
+    x += 1;
+    return x;
+}
+
+// Equivalent to x++
+int postincrement() {
+    int result = x;
+    x += 1;
+    return result;
+}
+```
