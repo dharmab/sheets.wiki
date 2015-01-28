@@ -43,7 +43,7 @@ while (conditon) {
 }
 ````
 
-Do not wrap the content of parentheses with spaces.
+Do not wrap the content of parentheses with spaces. We don't do that when writing prose ( that would look weird! ), so we don't do it when writing code either.
 
 ````Java
 // DO NOT DO THIS
@@ -58,7 +58,7 @@ if (conditon) then {
 ````
 
 ## Braces
-Do not place opening braces on a new line.
+Do not place opening braces on a new line. Indentation is adequate to indicate nesting.
 
 ```Java
 // DO NOT DO THIS
@@ -74,6 +74,7 @@ public void myMethod {
 ```
 
 Always use braces for if-statements, even if the body is a single line.
+
 ```Java
 // DO NOT DO THIS
 if (condition) then
